@@ -12,4 +12,4 @@ npm package (`@s3sql/sdk`) coming soon.
 
 Docs: [s3sql.dev](https://s3sql.dev)
 
-MIT license.
+Apache-2.0 license.
